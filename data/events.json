@@ -1,132 +1,138 @@
 {
   "meta": {
-    "dataCutoff": "2026-12-21 09:20（中国标准时间）",
+    "dataCutoff": "2026-12-21 15:17（中国标准时间）",
     "timeWindow": "过去24小时",
-    "generatedAt": "2026-12-21T09:20:19.349968+08:00"
+    "generatedAt": "2026-12-21T15:17:25.014640+08:00"
   },
   "events": [
     {
-      "id": "evt-20261220-001",
+      "id": "evt-20261221-001",
       "tracks": [
-        "半导体设备"
+        "半导体设备",
+        "美股市场"
       ],
-      "targets": "行业整体",
+      "targets": "英伟达（NVDA.US）、AMD（AMD.US）、半导体设备行业整体",
       "eventTypes": [
-        "机构观点"
+        "政策监管"
       ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "sentimentFactor": "政策因子",
+      "impactDirection": "负面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "杰富瑞发布观点称半导体设备行业高景气行情将持续至2028年，认为市场对利空反应过度。",
-      "marketInterpretation": "机构认为设备板块利空被过度放大，景气周期延长。",
+      "coreFact": "美国参议院通过先进AI芯片出口管制立法包，英伟达、AMD及半导体设备商面临新的出口限制。",
+      "marketInterpretation": "媒体称全球半导体供应链再承压，芯片出口管制表决受关注。",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tQ21fZG10RVlUM3A4d09ydEYzSFJIUHFVN2xVV2JOOGM3c3IwMzJOSFpUSnFXc3hSb3U1anQ4eGllQ2ZGUW1ONA?oc=5"
+          "name": "证券之星",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MaW8wd042NzVIYmFMYnJadlJLSUpPejVIQ3l4X2lGTmVKLUprY2RhZlFqZk9Zd1QteUxrNTRDa0tqNWQyM2NQa2hHMlRaLW9MQTBZME81cF9tdk0xM0x5bEpOZTI?oc=5"
+        },
+        {
+          "name": "中华军事",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53S0hxbkQ3VDBxdkpSc1NzQTBjNHUzOENkYlJrZ2RRLW9JQU5UTDB1djJDQ0NNdFNkWVZ6TFAwWVdXUjhEUWY1QURxeEk2UDY5QzhkZmc1NHBJOVkwZ1lZaTdOODdmUk15eFZ0QmVKSjE?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-002",
+      "id": "evt-20261221-002",
       "tracks": [
         "半导体设备"
       ],
-      "targets": "行业整体",
+      "targets": "半导体设备行业整体",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "证券时报报道，年内A股半导体并购金额超千亿元，产业链整合进入价值补强新阶段。",
+      "marketInterpretation": "媒体称产业链整合进入价值补强新阶段。",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "证券时报",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0dnpuRWYxZmNpVFFQMS1kTGwwU3FTZ2NmOGVOMVZ5QnFKMzNiaGJRWS1DdV8yaldxY0pqMFByZzJIbVl1NXN5UmVyel9GeUtHbm9lcDNxMmh0bjU2?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-003",
+      "tracks": [
+        "半导体设备"
+      ],
+      "targets": "国泰海通证券（机构观点）",
       "eventTypes": [
         "机构观点"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "国泰海通发布观点称静电卡盘国产化将加速推进，助力半导体设备产业发展。",
-      "marketInterpretation": "机构认为零部件国产化是设备产业链重要方向。",
+      "coreFact": "国泰海通研报认为静电卡盘国产化将加速进行，助力半导体设备产业发展。",
+      "marketInterpretation": "机构看好静电卡盘国产替代对设备产业的带动。",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
           "name": "英为财情 Investing.com",
-          "time": "2026-12-20",
+          "time": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6X19LZEZ0ZFlqQVRLcVEtT2RwZFVpWEtheHExSjdKTWNXZ3RoVmlibVpBRU9ERW91Wm0tZExNSUxhaXJMc3N6ZGZfMHkyMXdlcXp1TjMxY1NuMUloSlRKOFhvOGVoNG1XSlR2X0pVZnQ?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-003",
+      "id": "evt-20261221-004",
       "tracks": [
         "半导体设备"
       ],
-      "targets": "中微公司（688012）",
+      "targets": "英杰电气（300820.SZ）",
       "eventTypes": [
         "公司公告"
       ],
       "sentimentFactor": "待验证",
       "impactDirection": "中性",
-      "impactHorizon": "长期",
+      "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "中微公司获得实用新型专利授权，专利名为“反应腔室和等离子体处理装置”。",
+      "coreFact": "英杰电气表示，目前公司射频电源产能可以满足现阶段需求。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
           "name": "证券之星",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NY0dwMm1ySTN1ajVBWkFqc3U3UENCMkxkUklkUks4X3F5bEd4RTlJM256bzN6Zkc2djIzcEI5UU5tM1F2UjlxRURJVFRrZUZ5Rkw0SGR5Z2dkX3ZMak9UNzd3?oc=5"
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrNmYzV1AzbnNxd3dGSHQ1aDRjRmlFSmFRNHhTa25xb1hnUjVVTU1TV0doV25yMmZsMXlSNTRlRGNYeUp5ZFotVDZCYkVzRVh1aHc2NGJFZDkzOHJBUk9VYWtB?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-004",
+      "id": "evt-20261221-005",
       "tracks": [
         "半导体设备"
       ],
-      "targets": "行业整体",
+      "targets": "有研硅（688432.SH）",
       "eventTypes": [
-        "行业数据"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "报道称年内A股半导体并购规模超千亿元，产业链整合进入价值补强新阶段。",
-      "marketInterpretation": "媒体认为产业链整合进入价值补强阶段。",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "证券之星",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlVC1EeU4zVHBTWDUyVm44eU1RY3dUVTkyQy12VXBOMVZjVWNYUGZCQ0N5aG8wOFBReW84SWRBaVBWSWlkRHRiUVd5blRkNnJsOHg2UUhoc1lwX2FTbHdYN3NB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-005",
-      "tracks": [
-        "半导体设备"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
-        "供应链变动"
+        "公司公告"
       ],
       "sentimentFactor": "风险因子",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
-      "evidenceStrength": "弱",
-      "coreFact": "朝鲜日报中文版报道称，中国DUV相关报道发布后半导体股出现下跌。",
-      "marketInterpretation": "媒体将半导体股下跌与DUV报道关联。",
-      "rumorNote": "该报道未提供DUV消息的权威原始出处，事实待核实。",
-      "publishTime": "2026-12-20",
+      "impactDirection": "负面",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "有研硅公告，8英寸区熔硅单晶募投项目延期。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "朝鮮日報中文版",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkt2bWlkWWRSbHRoNGVxYjRVaGtpb0lUSXkwVVRVS09hb0hGM1REMzVoYU5jRmJIQzVOV1NkNDZPTTFBRjVzeXl0dE9QTkdSb1BVWDBCcVBuRmY0Q3lQQThsdU5faGtRYkRseWJNUWdKRW5qVDJhcVFlNVZmYlB0d25UazlmMGdGSTRTZEk1X0JYZW5Rc3hVTk91QTlhdGMz?oc=5"
+          "name": "东方财富",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0welEtSURXckZ5NEp5TmpBY25GTGRSRk5KWThqZWZkaF94OWc5SkljZ0w2RVFiNURseWtSQ0NIeTBJWEVaYlRUOHBLZGR5VTVuRVExV19ER1BGZVVkVl9IWQ?oc=5"
         }
       ]
     },
@@ -135,16 +141,67 @@
       "tracks": [
         "CPO"
       ],
-      "targets": "行业整体",
+      "targets": "CPO/NPO行业整体",
+      "eventTypes": [
+        "技术进展",
+        "机构观点"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "机构观点认为，NPO有望先于CPO迈入规模化阶段。",
+      "marketInterpretation": "机构认为NPO规模化节奏可能领先CPO。",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "搜狐网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJmeTJhVXVKdnVpd2NQclJoc2lUVWY5OXFGRFpDV2IyZ3I5cFJVUmpKSEdRWW1Ibmg4VlZJZHZVa1o4SXF4UkhqZjBNeUdvVEtyenNfOE1ZR3dVWWtGM3ZIM1pFczJPVUE3Wm1LdzV3dGIwNWF2ZU8tVFZBOFBkdnNMdHhSdFZlWjZCZA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-007",
+      "tracks": [
+        "CPO"
+      ],
+      "targets": "英伟达（NVDA.US）",
+      "eventTypes": [
+        "技术进展"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "正面",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "财联社早报提及英伟达披露下一代CPO技术。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "财联社",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YMXQ2U0Mwd0huMldyMHlfMndoU3VacDJJc0RiUDNYeUJMX2M4MlpIRFVZSE04RjFrS0VVTDFpTFdrUWY1OG5uWg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-008",
+      "tracks": [
+        "CPO"
+      ],
+      "targets": "光通信行业整体",
       "eventTypes": [
         "机构观点"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "中信证券发布观点称光通信板块估值已较充分计入悲观预期，布局价值开始显现，并提示两条投资主线。",
-      "marketInterpretation": "机构认为板块估值已反映悲观预期。",
+      "coreFact": "中信证券认为光通信板块估值已较充分计入悲观预期，布局价值开始显现，关注两条投资主线。",
+      "marketInterpretation": "机构称板块估值已计入悲观预期，布局价值显现。",
       "rumorNote": "",
       "publishTime": "2026-12-21",
       "sources": [
@@ -161,102 +218,52 @@
       ]
     },
     {
-      "id": "evt-20261221-007",
+      "id": "evt-20261221-009",
       "tracks": [
         "CPO"
       ],
-      "targets": "行业整体",
+      "targets": "汇聚科技（01729.HK）",
       "eventTypes": [
-        "行业数据"
+        "机构观点"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "光通信板块走强，汇聚科技涨近5%，机构指2027年光模块需求高增确定性较强。",
+      "marketInterpretation": "机构认为2027年光模块需求高增确定性较强。",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "证券之星",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OGN6a3Q5dlo4XzY1UW5HX2lnUlF0NmgzYkoyRjI3YXpTQzE1Mk9QZEgxbnpvLUNJMVpzNWN4YmZFYS1UMEM2OExna29nSjcxbXNKeUM4X2RrVFhZTUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-010",
+      "tracks": [
+        "CPO"
+      ],
+      "targets": "达运精密（友达旗下）",
+      "eventTypes": [
+        "技术进展"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
       "impactHorizon": "长期",
       "evidenceStrength": "中",
-      "coreFact": "FIA发布数据称AI光纤DCI年需求到2030年将达500万英里。",
+      "coreFact": "DIGITIMES报道，友达旗下达运精密进攻CPO与先进封装，2027年产品问世探路。",
       "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "讯石光通讯网",
-          "time": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnU1cwaklXQ2l2X2p1ZjhENzEtTVJzVFh6c3hUX2NTOS11c2ZSYnJRVVd0MmpleWJHLUN2X25KUE1hRGtScGROVjJJaHhaZjZrNm1rMEt4V21mdS1faXpRdTBGcGNoM0ZseTdaMVpfUW94WnV1MlZIYg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-008",
-      "tracks": [
-        "CPO"
-      ],
-      "targets": "达运精密",
-      "eventTypes": [
-        "技术进展"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "长期",
-      "evidenceStrength": "中",
-      "coreFact": "DIGITIMES报道称友达旗下达运精密切入CPO与先进封装，相关产品预计2027年问世。",
-      "marketInterpretation": "",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
           "name": "DIGITIMES",
-          "time": "2026-12-20",
+          "time": "2026-12-21",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xQzlUbXNVdmsxbExxeXFZbTJRQ0xoOXRlMGR2SWRndTVMSmU1a1B1OG1YOEl6ZlJkZmhtS2RVQW9oQllFekdjSzUzNG1WblhOam9zaG5zYi1xeEEwRFZWUEpaWDV5QjhfdnNMUEVjSEZmemlGZ2puNWx3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-009",
-      "tracks": [
-        "国产算力"
-      ],
-      "targets": "燧原科技",
-      "eventTypes": [
-        "公司公告"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "财联社报道称燧原科技登陆A股科创板，补强DSA架构算力拼图。",
-      "marketInterpretation": "媒体认为科创板算力产业集群进一步成型。",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LejlGV1BnSG8yekRnNXZvWUNGZ3otblROQjNUcHdPZVNNYllkbWIyRnZJRkxGMUxRbjlETEhRZk5fZnBPWVJnTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-010",
-      "tracks": [
-        "国产算力"
-      ],
-      "targets": "海光信息（688041）",
-      "eventTypes": [
-        "技术进展"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "东方财富报道称海光信息新一代DCU产品已进入客户验证阶段。",
-      "marketInterpretation": "",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "东方财富",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfM3A2T3VhZUVJRWdGakJtc19ldE83dXBfdklwVFM1djduWHN3RGpYeGZ6UFdJLV9JQm02Qk9FdUk1Q05SR3NmVThVcTBmMnpnWTNRRzlzMkRLRnB0UVZiSA?oc=5"
         }
       ]
     },
@@ -265,181 +272,185 @@
       "tracks": [
         "国产算力"
       ],
-      "targets": "行业整体",
+      "targets": "中科曙光（603019.SH）",
       "eventTypes": [
-        "机构观点"
+        "技术进展"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "中信建投发布观点称看好网络安全、国产GPU及率先释放业绩的SaaS企业。",
-      "marketInterpretation": "机构将国产GPU列为关注方向之一。",
+      "coreFact": "中科曙光发布五款超节点新品，被媒体称为刷新国产算力想象空间。",
+      "marketInterpretation": "媒体称新品刷新国产算力想象空间。",
       "rumorNote": "",
       "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "大河财立方",
+          "name": "证券之星",
           "time": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NZ20wVzVWdW44MXlIQ2JnRDZBVEo4VGdWcFRleXlwZFA3MFRabDlVcjJYSmJnQTQ3OXdQc19HVW00QVZ1dFVYSkVfN21iVlc2WjZr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtRTV5LTVuTFNya3hEX2JIMmMtZFlqUC14emEzNzdDbUYxWW0xYUNwM1ZuT3JoLV9BaE95YXE4RHZwd29IYVNPTXoxeW4zbFJQaElsamxJQjhPaEFUcU5NLXhB?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-012",
+      "id": "evt-20261221-012",
       "tracks": [
         "国产算力"
       ],
-      "targets": "行业整体",
+      "targets": "华为昇腾（行业整体）",
+      "eventTypes": [
+        "技术进展"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "正面",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "湖北日报报道，我国首个华为昇腾950DT千卡集群在光谷投用。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "湖北日报传媒集团",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlT3czbU5qV0F0RXFHWFlyclVoeXVKQnFFOW5ZQUZGd3pvMnRrWmpjOVRaODdiZWVGZV9SZHl5V0ZXOUl1OVVZUkd1V0pTaGI1YjBwTnFMSTM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-013",
+      "tracks": [
+        "国产算力"
+      ],
+      "targets": "国产算力行业整体",
       "eventTypes": [
         "行业数据"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "财联社行业观察称国产AI产业竞争焦点从跑分转向Token产出效率。",
-      "marketInterpretation": "媒体认为评价维度转向推理效率。",
+      "coreFact": "群智咨询数据显示，2026年国内新增智算约236万PFLOPS，国产算力占比超7成。",
+      "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52VVRNLTY0TnhPenNkTTVtY3YtN3NmVnN1ZkVCRXR0WXIzTTl2aVJRbG1xOElzcFo4d3RXSGRlc1lHNF9heUg3Rw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-013",
-      "tracks": [
-        "国产算力"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
-        "供应链变动"
-      ],
-      "sentimentFactor": "风险因子",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "同花顺报道称昇腾超节点竞争转向整柜形态，功率器件国产化进度相对滞后。",
-      "marketInterpretation": "媒体指出功率器件国产化慢半拍。",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "同花顺",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nRVlhVFlteWtjS2drNGJxYm9BNFZBdjRielZ3SmhhZ1dQa1QxSFZEdi1kSjVjTG9hTXp3UmVJRXRocldGNXNpQU1ITEVzV29NTnJhWVJZTEFGSWhYVHEzTQ?oc=5"
+          "name": "观点网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YaWNoM3FJRXhkV05TSlpUcjJSdnRORVhfdUYzem1Sb012OXI0S01nMjNteGVoVUtEVTBDLVdaNUYtUWZOaVVCMDBWa0hQMmktWEdXQmtwdlNPaHNJT0JRRmFR?oc=5"
         }
       ]
     },
     {
       "id": "evt-20261221-014",
       "tracks": [
-        "存储芯片"
+        "国产算力"
       ],
-      "targets": "台积电（TSM）、英伟达（NVDA）",
+      "targets": "中国移动（600941.SH）",
       "eventTypes": [
-        "技术进展",
         "供应链变动"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "长期",
+      "impactDirection": "正面",
+      "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "报道称台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；英伟达据悉要求台积电评估3D DRAM。",
-      "marketInterpretation": "媒体认为存储代工模式或出现新探索。",
-      "rumorNote": "英伟达要求评估3D DRAM为“据悉”表述，未见官方确认。",
+      "coreFact": "中国移动超31亿元超节点集采落地，媒体称国产算力基础设施进入规模化部署阶段。",
+      "marketInterpretation": "媒体称国产算力基础设施进入规模化部署阶段。",
+      "rumorNote": "",
       "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "大河财立方",
+          "name": "腾讯新闻",
           "time": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85amg0bklLc0xCSFRtU3NFNUgzUkVNZk9ELVVfUnY1Z0RxNWtELWt5ZnFBMXNQcUpFel9GYWhQOWZWRENHUWlwMllTZjdqcTB0d2E0?oc=5"
-        },
-        {
-          "name": "观点网",
-          "time": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80Q1BIY2VqdzFEeVlnWVFQcjVERktSOXRGXzktVVI2ZDcxNS1HTG5rQmQxaWJSelJOYk5xb3hLOEF3YWxQUUZtSmstd1RlbVQtdGVlY0JPMEY4TWJBQnlpNFdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUUYtZjNZWVJYX3Y3XzJzNXdrdDlzT1hLWVgzUkdVZHlvcGotMGVCUDZObjd5eDVMUDZBelZULWNKV1ltN09VeldXa0dHOTVHNzZINHZB?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-015",
+      "id": "evt-20261221-015",
       "tracks": [
-        "存储芯片",
-        "美股市场"
+        "国产算力"
       ],
-      "targets": "SK海力士、闪迪（SNDK）、美光科技（MU）、希捷科技（STX）、英伟达（NVDA）",
+      "targets": "国家数据基础设施（行业整体）",
       "eventTypes": [
-        "行业数据"
+        "政策监管"
       ],
-      "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
+      "sentimentFactor": "政策因子",
+      "impactDirection": "正面",
+      "impactHorizon": "长期",
       "evidenceStrength": "中",
-      "coreFact": "21财经报道称美股暗盘存储芯片板块集体跳水，SK海力士、闪迪、美光、希捷跌超1%，英伟达跌近1%。",
+      "coreFact": "国家数据基础设施行动计划征求意见，“十五五”分两阶段建设。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
           "name": "21财经",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFppU2pxMFMzZ0R5enJPY3ptTXFuOWFsZTVzY3VFZHY5bmxieDF2dE9jaGl1VTlOcnpMcHVZc2Y5ZkxsOG1FcF8wUm1aTmxNN0FqalJjanpXYjhCYW9qY01mNHN6ejhES0JMWVpNYnhsVWZvcmJBMU9GYUp2NDU0U201LUJ3M2VSTVBWRg?oc=5"
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdndXOUNUZml4dXFCaVhDYXd4UFdYWE8wcnpGSGFRcURJSEpYdGRvRUdrNjc5RUhZWFlVMGtzM2hXLVBuOEI2bE45THhvLVU3X3hjT1o1SWtzSjJZMmtWb1NMN3M0TjhhV0dxZ2JZdGlOWmNFbTF4aUE0ZnBoR2FEcU9sMkt6a0dyMzhEeQ?oc=5"
         }
       ]
     },
     {
       "id": "evt-20261221-016",
       "tracks": [
-        "存储芯片",
-        "美股市场"
+        "存储芯片"
       ],
-      "targets": "英伟达（NVDA）、SK海力士、闪迪（SNDK）、美光科技（MU）",
+      "targets": "台积电（TSM.US）、英伟达（NVDA.US）",
       "eventTypes": [
-        "行业数据"
+        "技术进展",
+        "供应链变动"
       ],
-      "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "长期",
       "evidenceStrength": "中",
-      "coreFact": "新浪财经报道称美股存储芯片股暗盘集体反弹，涉及英伟达、SK海力士、闪迪、美光科技。",
-      "marketInterpretation": "",
-      "rumorNote": "",
+      "coreFact": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；英伟达据悉要求台积电评估3D DRAM。",
+      "marketInterpretation": "媒体称探索存储代工新模式。",
+      "rumorNote": "英伟达要求台积电评估3D DRAM为媒体转述，未见双方正式公告。",
       "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "新浪财经",
+          "name": "集微网",
           "time": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xYjNGd0ZMUXg0Y2F5VFdscUJBTlJYdkRaSU96OUpISzlmZGVZejBGVDJOOFJfX09aMW1kR3ZoMkdMS3ROcUExbFp4emszczhhTzlzVGI4clQzZzZVRy04SWNWTWtLTVpQVFBTVXlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53RmF2VXRWUGVtVTFjMkRKS1lvQjdZcFpncy1yaFNuR1VwTUlsWFNDN2NZQ1pzNlE4TjV3TFFxZkhiS1E?oc=5"
+        },
+        {
+          "name": "观点网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RRmpYOUNFbDlBVmVzVTRDMDV5VmIwTjVwUlBNR0FNa2M5eFNpaTYyTFZldmZqazgxQW1fQWt3YkxGTFpMcFlNenZKRUcyZw?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-017",
+      "id": "evt-20261221-017",
       "tracks": [
-        "存储芯片"
+        "存储芯片",
+        "美股市场"
       ],
-      "targets": "行业整体",
+      "targets": "美光科技（MU.US）、SK海力士、闪迪、西部数据",
       "eventTypes": [
-        "机构观点"
+        "行业数据"
       ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
+      "sentimentFactor": "流动性因子",
+      "impactDirection": "正面",
+      "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "财联社海外研选称摩根大通认为存储涨价周期明年或见顶，但仍看好后市。",
-      "marketInterpretation": "机构对周期见顶与后市看法并存。",
+      "coreFact": "美股存储芯片股暗盘集体反弹，SK海力士、闪迪、美光科技、西部数据上涨；日韩芯片股高开。",
+      "marketInterpretation": "媒体称A股盘前外围利好传来。",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uR0JGVEZWdHZ3eTg3RWxncXUyZTNQNWVNSWw5TjZRdWduQmJpZmktYXRpTFg3N0tsNG1hTWJhTE1NbnBBcU1lUA?oc=5"
+          "name": "21财经",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ2RfZ3N3cWxtYkpYdHpzMHdpZGJ0QkV1dE9EUURhVzZaUEQzb25UTDliVzREX1JTZlVuNllzOGJtMVBjSy1qR0dkWFJuUGdDT0tyb0phWEFJVjJXazRIbTliNXczNmZNWFpsY2laTGNFMWFQQXlzREJydEN6LV9sV0hMak9PUFB0NmNZVA?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YUllyVUlnVm5Fc3JseUkwR1VKZTlXV0lPVzRPcng2RTJWUm1JUk8ybDVTQW1Sb1JCTXJXX1VwZHJtTGVDdWRGQnhlOFM?oc=5"
         }
       ]
     },
@@ -448,7 +459,37 @@
       "tracks": [
         "存储芯片"
       ],
-      "targets": "美光科技（MU）",
+      "targets": "芯天下（拟港股上市）",
+      "eventTypes": [
+        "公司公告"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "存储芯片供应商芯天下启动港股招股，拟12月30日上市，募资不超过7.09亿港元。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
+      "sources": [
+        {
+          "name": "21财经",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmtqQWVQMU5XYmZrbTZhemFBRTUyX0RyX0d5N3lnQlpqejhNYjMyeWl3ZGRpSjZ3ZXBiSVQtWFJ5UFBrQWpGSlQtUjRaODRsQUJvNDRRVzRTMmo5cm8yeFRsMzlOZzNfTnBhaGhITzIzSkhDajYzdm5VbHhIMllPa2xnZnJhTkl5NWdlRQ?oc=5"
+        },
+        {
+          "name": "中金在线",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNmhKSERpX2ZraVp2Qkp2N3k4UVBHaFlDWlhkb1Bkek9HX3NuTUVXblRIaU80dGVCMWJ6dWhDdWZmTnB4NEdvMDhQdUpUWG1PQUZQZzBNZXdGdDI2Y0U5MTRPS0tFT1ZIOGMxMnFn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261221-019",
+      "tracks": [
+        "存储芯片"
+      ],
+      "targets": "美光科技（MU.US）",
       "eventTypes": [
         "机构观点"
       ],
@@ -456,8 +497,8 @@
       "impactDirection": "待观察",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "证券之星报道称美光称存储短缺将持续至2028年，但市场提前交易繁荣终结，当前约4.2倍PE。",
-      "marketInterpretation": "媒体讨论低估值是否构成价值陷阱。",
+      "coreFact": "美光称存储短缺将持续至2028年，但市场提前交易繁荣终结，媒体讨论其低PE估值争议。",
+      "marketInterpretation": "媒体称市场提前交易繁荣终结，低PE暗藏价值陷阱争议。",
       "rumorNote": "",
       "publishTime": "2026-12-21",
       "sources": [
@@ -469,202 +510,132 @@
       ]
     },
     {
-      "id": "evt-20261220-019",
+      "id": "evt-20261221-020",
       "tracks": [
         "存储芯片"
       ],
-      "targets": "行业整体",
+      "targets": "汽车行业整体",
       "eventTypes": [
         "供应链变动"
       ],
       "sentimentFactor": "风险因子",
-      "impactDirection": "待观察",
+      "impactDirection": "负面",
       "impactHorizon": "短期",
-      "evidenceStrength": "弱",
-      "coreFact": "BT财经报道称存储现货价格下跌约三分之一，中国科技巨头削减韩系存储长约订单。",
-      "marketInterpretation": "媒体关注长约与现货价格背离。",
-      "rumorNote": "砍单细节来自单一媒体，未见公司公告确认。",
-      "publishTime": "2026-12-20",
+      "evidenceStrength": "中",
+      "coreFact": "蔚来李斌承认芯片价格上涨数倍，媒体称AI需求下汽车企业面临存储芯片供应压力。",
+      "marketInterpretation": "媒体称车企在AI“吸血”下沦为供应链底层。",
+      "rumorNote": "",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "BT财经",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYTI2WXZvZWhOX2dDbWhYS2dDS1hNXzZ2LTVqemZHMVJoVEhicjN3MW5HR0RJb185WllqbTB5RmJXbUhUSEN4b0xrRmJvN3RkQXlmVGw3dmdFbm1F?oc=5"
+          "name": "汽车之家",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wczNfQ0JGaE5feXA3YWFYUm9oV1hWTHZKdjFkcjNnY1Vwa2FRbk9vby0tWTJQdHNUdHRWSUw4bkpzdXM0REFrZ0J2UjhEOUpyUnFhaHJIZkRRa0k?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-020",
+      "id": "evt-20261221-021",
       "tracks": [
         "恒生科技"
       ],
-      "targets": "恒生科技指数成分股",
+      "targets": "恒生科技指数",
       "eventTypes": [
         "行业数据"
       ],
       "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "东方财富报道称港股收盘恒指涨0.9%，智谱涨超12%。",
-      "marketInterpretation": "",
+      "coreFact": "港股午间收盘，恒生指数涨0.88%，恒生科技指数涨2.86%，科网股与软件类股表现强势。",
+      "marketInterpretation": "媒体称科网股、软件类股强势，有色金属股走低。",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
           "name": "东方财富",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42bTJfd1NSLWhoNnVTUkdDYVpGbTRVQUxGdFd6NU1KNm9lX1A4YjBibC1CemRrZHdFYWtUdGZxT2xLVUdPUWo5Z29pYmFJSXFscnFqcU1FNklWMUVKVzF5Yg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-021",
-      "tracks": [
-        "恒生科技"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
-        "机构观点"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "中信证券发布观点称促消费政策下港股更为受益，建议重点关注出行和餐饮龙头。",
-      "marketInterpretation": "机构认为港股消费板块受益于促消费政策。",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SbjNxck5lalhIeUVSZkpRNDY1UE40OEtuNXo2QXQzbmwxdW1IVkxZM2ViMm96dm1HQ0dRWWh4XzFKXzZfMkx6RmNSS3dPU0Y5c3luc3F5UEFxMUY4Smxib3hROFpGUQ?oc=5"
+        },
         {
-          "name": "英为财情 Investing.com",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QRGxxS2w2NGljNzh6Rm1CbjFUeVlRYklvZ0FSZ0ZySElvZkpfRHhhY0QtT3cyOTZ1bTlJREdPdXhmTWh1cVYtVzJEald6ekRmSFp5cURYSG9ZUTJybWZvSWdYT0kwenNnbFA1X2U1ZGM?oc=5"
+          "name": "观点网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tazNTaXRCMklrQ2llUmVFYkRJNDBDUGtGajZHUUUyWmlmdGIxQUs4ZVhnY2JhMXdLUWNZdW50QkZiYUlaSGhHUTRGc1hGQ1phWGp3RDlFa3I4czhOZlA0N253?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-022",
+      "id": "evt-20261221-022",
       "tracks": [
         "恒生科技"
       ],
-      "targets": "行业整体",
+      "targets": "港股AI板块（迅策、MINIMAX、智谱）",
       "eventTypes": [
-        "机构观点"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "中金刘刚发表观点称港股“成也AI、败也AI”，并称“每个山头上都站满了人”。",
-      "marketInterpretation": "机构提示AI交易拥挤度问题。",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "新浪网",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaC1pWXdKb3VKVUFVQnRaQm02LTZ6RzlFZ0EyWDRkV3RjUjBFYkMtOV9QNnZpSkotVzZtOVBwbC10SDJZTGZLNUhpVDlKbmV3NHgzcWkzN1FOUEJPLW5QdHMwQUJFb2tKbjVDcGtMZHRha3lCRjdrckcyb0lEZURHN21ZVEdNRGhQVVd4eC1qaC1jZEl2Qnc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-023",
-      "tracks": [
-        "恒生科技"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
-        "流动性因子"
+        "行业数据"
       ],
       "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "东方财富报道称本周南向资金买入居首为一只长牛股，10股持股量环比增长超20%。",
+      "coreFact": "港股AI股爆发，迅策涨35%，MINIMAX涨17%，智谱涨超9%。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "东方财富",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSZlVkLXR3NnRFYlFRTFdxbkF0Z1AxaUkxTmhFWThDT19IRHI5aHR1dFpYb0NOd1dYR1IzaWtvbkh2UUZMdG51cFBYdDJScDdDT0tONGZ4MUVCTmJ5UHlkTg?oc=5"
+          "name": "21财经",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0FxdHBFaFB4Z3U1V0poTFJGT0tzR2dOUk1lTmtkSkpUTWZGckxuenUxaXd0bmJIb1VZdWhLa3BoVkZvUXd0R0JfbUpxc1J1OVdhb2RBbGxzMUQ5YTdZS2pnT2liTGFSY1Q5dkdYSmhXYy1hLWl3dnpxd0FwWmtidmphTVdMNmRYMm1Hcg?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-024",
+      "id": "evt-20261221-023",
       "tracks": [
         "恒生科技"
       ],
-      "targets": "行业整体",
+      "targets": "恒生科技指数",
       "eventTypes": [
-        "流动性因子"
+        "行业数据"
       ],
       "sentimentFactor": "流动性因子",
       "impactDirection": "中性",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "中财网公告显示港股通科技ETF易方达（159191）将于2026年12月24日至25日暂停申购、赎回、转换及定投业务。",
+      "coreFact": "AAstocks报道，恒生科技指数近期急挫引发期货及期权交投急增。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "中财网",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45SkozQ1NOX3J4SFR0c2VTWHRjc05nWVA3ZzBEVGt1aXNrVkFlUVhSSDJIWUVlMTdzazlzckg2aVlfallWTVk2Tno0Vl9wN29lWGk2Njdn?oc=5"
+          "name": "AAstocks",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LLWljdXhGTWhQb1NPOW1ISW44b05MQ0l0Q21BdkhxeXNIOVAycENHVFg0M3pkYmRtVmxXSlRlVTB5MHBHOUg0dUE1ZEIzX0xFT3ZabFJyb19ReWhod09DcXpmUnl3R2VKOGlVa1hBMXU?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261220-025",
+      "id": "evt-20261221-024",
       "tracks": [
-        "美股市场"
+        "恒生科技"
       ],
-      "targets": "纳斯达克指数、费城半导体指数",
+      "targets": "恒生科技ETF易方达（513010）",
       "eventTypes": [
         "行业数据"
       ],
       "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
+      "impactDirection": "正面",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "财联社报道称美股收盘科技股重挫，纳指跌超2%，红利与能源巨头再创新高。",
+      "coreFact": "港股软件板块早盘走强，恒生科技指数涨近3%，恒生科技ETF易方达连续6日获资金净流入。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-20",
+      "publishTime": "2026-12-21",
       "sources": [
         {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FVjZ6SUdpZnlzNDRpeEZ5a0hSWXZrS0FjVFd4dUc0YklzTWc5Y0UyQmdiMEZLZHRMcUQ1VkxGN1ZjZDI0MGNnLQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261220-026",
-      "tracks": [
-        "美股市场"
-      ],
-      "targets": "费城半导体指数",
-      "eventTypes": [
-        "行业数据"
-      ],
-      "sentimentFactor": "流动性因子",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
-      "evidenceStrength": "中",
-      "coreFact": "财联社早报称美股出现大幅抛售，费城半导体指数重挫12%，创2020年以来最大跌幅，国际油价大幅走高。",
-      "marketInterpretation": "",
-      "rumorNote": "",
-      "publishTime": "2026-12-20",
-      "sources": [
-        {
-          "name": "财联社",
-          "time": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTTk1EZzZOcVNONi01cy1TYXNJTkZFM1l3bFJlUlNpMFpFeTRjN0dxWkZjYi1SRm82VzB2N3dqNVZnV0hpWW00eA?oc=5"
+          "name": "搜狐网",
+          "time": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRG9WWGhwREVrQjBYcVVpLVpIWEpfaS05eS1HT2RLQkZKTnpTU0FlUFdnWU5tVzA3a0QyNFRmNW55eXVsWS1CUThhU19HNWgxOG5TWE5UVW9KUm9zWXpHeEJETktpcVlwdmEtYk8yd0gzdENCZFhNZTdid3ZpLS1VM2lYS242S0Fh?oc=5"
         }
       ]
     }
