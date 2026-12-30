@@ -1,68 +1,58 @@
 {
   "meta": {
-    "dataCutoff": "2026-12-29 16:21（中国标准时间）",
+    "dataCutoff": "2026-12-30 09:20（中国标准时间）",
     "timeWindow": "过去24小时",
-    "generatedAt": "2026-12-29T16:21:38.112846+08:00"
+    "generatedAt": "2026-12-30T09:20:20.460696+08:00"
   },
   "events": [
     {
       "id": "evt-20261229-001",
       "tracks": [
-        "存储芯片",
-        "美股市场"
+        "半导体设备"
       ],
-      "targets": "长鑫存储（未上市）",
+      "targets": "英杰电气（300820.SZ）",
       "eventTypes": [
-        "政策监管"
+        "公司公告",
+        "技术进展"
       ],
-      "sentimentFactor": "政策因子",
-      "impactDirection": "正面",
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
       "impactHorizon": "中期",
-      "evidenceStrength": "强",
-      "coreFact": "美国国防部将长鑫存储移出“中国军事企业”（1260H）名单，多家媒体援引该名单调整报道。",
-      "marketInterpretation": "媒体认为名单移除或降低相关供应链合规摩擦预期。",
+      "evidenceStrength": "中",
+      "coreFact": "英杰电气12月29日回应半导体设备话题，称聚焦射频电源技术攻关与产能建设，订单情况已披露。",
+      "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "华尔街日报中文网",
+          "name": "证券之星",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPdEVTUmZ4MjVXd2djWnlMNVRuUUtwejgtaXcxcWxyXzM0bG1UV3E3ZkJnRExrQ3FBeTFUWUFXS1B0RXJpd0w3c3E3bjNpTDFvSzBRSDRMTHRBbDQzUnVSTWxCV1BZV0o2bkwwNW1IRC1zbjV2Q21KeGsxVC1ydnBFYTlDZWVtT2ltbnIwUGVNOTV2RHhWeEgtNm1ZTjJSN2h3UVZEdU1tTVdjeFI2VFJNbzVQSHA0bnp1S2VySXFLMVRtYkRDYUl1ZzNZR25yaTVPQTNzQjBoeFc4c2pwNkJBblY0LUFiQ2lvU0hxVzRRdFJESlZ3YWM3akRVOUxTTG9GZ0JwR2FhX01VTzQyZk9oZEtjRUFQUHd3ZG5RS1pTVkVqNGhOdkFHemhFM1o2M0Vfb0loMlVCN0tZZUotNUt3Y3dFbVJJNFllVlE?oc=5"
-        },
-        {
-          "name": "新京报",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMEk5MjdGLUVRSEgzZkNXUU5ZTkZlc2xXTzE0Smh1Z2M2bnB3NTBNNVF0TU1aM3hIdWFxQm5XWnNYRTBka0wzaUxKbmcyYUpQYWpjNjlzQ3V0NHg5R3dDQkdVTjg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTTGZkQUc3aHdfMkxkMC1JLUUwTGFZdHFlVjJDQW1CSWxXeDlkYmR0ODZuNThsVFVocTF1WmY2OGg3cUJzT3o3OVgteEYteHR4YkxGMEZmQnZTbkhHME9fUVRn?oc=5"
         }
       ]
     },
     {
       "id": "evt-20261229-002",
       "tracks": [
-        "存储芯片"
+        "半导体设备"
       ],
-      "targets": "行业整体",
+      "targets": "精测电子（300567.SZ）",
       "eventTypes": [
-        "行业数据"
+        "公司公告"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
-      "evidenceStrength": "中",
-      "coreFact": "日韩存储芯片三巨头集体上涨，SK海力士盘初涨超3%，日股半导体板块走强。",
-      "marketInterpretation": "媒体称海外芯片情绪回暖带动存储链走强。",
+      "impactDirection": "中性",
+      "impactHorizon": "中期",
+      "evidenceStrength": "强",
+      "coreFact": "精测电子公告，全资子公司拟出资5000万元参与设立半导体产业投资基金。",
+      "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "21财经",
+          "name": "东方财富",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3BscGd1NHdxSENrYVRaVmVGLXU4R2R2V2twUmR4dEt2UHRYVDZsOGY4ZGptT1A0Ul9NblFzcGk0aXdzbmdoWjhxSWNDa2J0SEdDNnBoUTZ1dWNDa3pmcExSV3ZFQWw0TEJpLU80ODVXcUdDS001dGZwOXU1b3I3dGtuSEtlZ29KOHpWeA?oc=5"
-        },
-        {
-          "name": "中国基金报",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUkI3bDdSM1poVy00b3ZHcU1raXBnaDVjN1MwUGpvd3NXWnltWHF0Y201cl8zUE05YVB2ZXlQaFdVNTNmSXNNdHI0eFVoOHBjWjVWYmVxNjcxMDlUdVdHNWhRMDBaVXM3UV9OejVzaEhYQXBRajFzWnpR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITkdoWTF6MXVVUENqVUZ4T2YxWlg5T2hPZ01WZVA4ejdnTmRpWDB1eUNLYzB5X0czZ0w2NDZ1YzAyeFFVVGIxLWhvemRZQks3ZDIzMHRVT3Rpdl83cmp3RU4wazJ3Zw?oc=5"
         }
       ]
     },
@@ -72,16 +62,16 @@
         "半导体设备",
         "美股市场"
       ],
-      "targets": "阿斯麦（ASML）",
+      "targets": "阿斯麦（ASML.O）",
       "eventTypes": [
         "行业数据"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "中性",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "美股三大指数收跌，半导体设备板块逆市走高，阿斯麦涨超4%，科技七巨头多数下跌。",
-      "marketInterpretation": "媒体称设备板块逆势走强，存储股回落。",
+      "coreFact": "美股收跌，科技七巨头多数下跌，半导体设备板块逆市走高，阿斯麦涨超4%。",
+      "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
@@ -89,11 +79,6 @@
           "name": "同花顺财经",
           "time": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KZ2g5UEhvLTRZSVFpdXRRbXhzclJ1U0NDczgtS0UtVC1tRU1JeEJNandNaFNIT3pZUmtwVUZEWjdBX3pVcWpjRmFlYmg2NGl6QTJSN0p5UTV1Q25QQ08zbEtn?oc=5"
-        },
-        {
-          "name": "中国基金报",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QTEc3RjZxZ0pIV1NwblNfRDc1RFJRcHpGWEdXVEhLU3hrdFIxT1BkakhXM3hORURyd3JaM1dXMmd3N3llVERZNFRrS19WTUlUSnk2SXBxRDdmZS1nOVFhR1o0U3pUN3FpRERHRk5NZDNfRUNxTHZsLVln?oc=5"
         }
       ]
     },
@@ -104,46 +89,47 @@
       ],
       "targets": "行业整体",
       "eventTypes": [
-        "机构观点"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "半导体设备ETF招商（561980）连续6日吸金超2.2亿元，海外芯片情绪回暖带动设备材料链走强。",
-      "marketInterpretation": "媒体称资金持续流入设备材料方向。",
-      "rumorNote": "",
-      "publishTime": "2026-12-29",
-      "sources": [
-        {
-          "name": "Jiemian.com",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VQzNVOXJ5czN0NDdKZHNHQmUzWUtzVEU0R3c4ZW5nUUpRN290WjFtSEVjeTlsUmpMUzRpUVcyM052MkJnM0VKVTVTTHhySWJCeFRDcko3VmE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261229-005",
-      "tracks": [
-        "半导体设备"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
         "政策监管"
       ],
       "sentimentFactor": "政策因子",
       "impactDirection": "待观察",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "报道称美国法案限制先进设备出口，相关基金关注半导体材料设备方向机会。",
-      "marketInterpretation": "媒体将其与自主可控主题关联。",
+      "coreFact": "人民日报报道，国际舆论批评美国出口管制冲击全球产供链。",
+      "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "证券之星",
+          "name": "人民日报",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hNXdHUWxiYTQwc2hmZDlwc1NGWlVYa2RESFRqXzBiamQ1R3Q0UTlpcE1udlpjSjJwanF5elVfM2RTUVowMDRmcjRSQ2hGRlpsS1czSVN1ZDhMT3lXX01JSlBxUFM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLXpYRmNQX19FOWhUMkRTUFR5QlQ3WElkOHgyOE52NG1aRnFsSUJGekFIei1SSzZkcmxtRXZQeE5JR0t6d24tcWZHTjV2dGdvUDRLRVozelNuYS10cHJ5ejlpTGZ2MnNWNVJXY0xGU1REX3Y0RTlIRWdnMkVuQTJvZg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-005",
+      "tracks": [
+        "CPO"
+      ],
+      "targets": "行业整体",
+      "eventTypes": [
+        "行业数据",
+        "机构观点"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "长期",
+      "evidenceStrength": "中",
+      "coreFact": "LightCounting预测，到2028年CPO/NPO市场规模将达50亿美元。",
+      "marketInterpretation": "机构重申光互连长期成长逻辑。",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "光通信Pro",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wa1Z1d3lBM2xicGdiTENVUTktbGtoUWxJR0w5VVJEQ0Q3VWVBNEJRQWJaUkJjaVFyWlcwVEpuVV92NnV0VExZMWtHcW9yZExaVjFTbGd1ODk?oc=5"
         }
       ]
     },
@@ -152,7 +138,7 @@
       "tracks": [
         "CPO"
       ],
-      "targets": "中际旭创（300308）、天孚通信（300394）",
+      "targets": "中际旭创（300308.SZ）、天孚通信（300394.SZ）",
       "eventTypes": [
         "行业数据"
       ],
@@ -160,20 +146,20 @@
       "impactDirection": "待观察",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "CPO板块再度拉升，中际旭创、天孚通信涨超5%，可川科技涨停。",
-      "marketInterpretation": "媒体称光互连方向情绪回暖。",
+      "coreFact": "12月29日CPO板块震荡走高，中际旭创、天孚通信涨超5%，可川科技涨停。",
+      "marketInterpretation": "媒体称光模块涨价潮引爆CPO概念。",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
+          "name": "东方财富",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IOHA3cWg1Nko4Qk5JS3FjQVpWVk5tb0NWendLQWNpU1pBRmVTajFoc05mS21iQlF1ZWE3N2t2LWxnU2pxXy1Mci1ITlNGWWRsV0FYUWdrcThyUFZqejJDaW5GZmpXZw?oc=5"
+        },
+        {
           "name": "大河财立方",
           "time": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tVjBfWnU1bUpWSUN1S0IzeGFPcjZlZkZmSGpKaHNRVjlqSFRFV2JKTUdiQmxPVWN2VGNRaDVqbk1CQWRQZUhsTDNOcTZ3YUFvQ1d3?oc=5"
-        },
-        {
-          "name": "富途牛牛",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHVGclZxSVF0aGxLUE9fWXdFWHlvVlRCd0tZQUxOLTU0MnFYZTF0NVY4ZnNBVmZ4RUtYWVo4UGhNZTZDZzZRYUdzV0J5ZkdidThreGpwRkN0QlRVMjNnUGxYUDZsMkhVUEd0Y1VZc3dtbnFyUUh2V2VBdE55MG0xNktkcVdrdTRxSGJCRG1xVXBzbU5pcS02d09HanNjN2lYRGV2M1EwWGVMaDUxSUN3c3paaw?oc=5"
         }
       ]
     },
@@ -184,13 +170,13 @@
       ],
       "targets": "行业整体",
       "eventTypes": [
-        "技术进展"
+        "行业数据"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "长期",
-      "evidenceStrength": "弱",
-      "coreFact": "MetaOptics与德克萨斯大学奥斯汀分校合作推进CPO玻璃基超透镜项目。",
+      "impactDirection": "中性",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "12月29日光电共封装CPO板块涨2.43%，开勒股份领涨，主力资金净流入61.29亿元。",
       "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
@@ -198,50 +184,26 @@
         {
           "name": "搜狐网",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3lVMWpZcGllb0NybXBBNF90THFrU19pTXQ5a0RfSFhUbktJNzVTRzRlNXpocGo2bG5JYnBrU24zTG9hVW9qSlFxRm5QZXQ0ekd0cnN6MVRvNXhWVGFqbFF6YjdSUnNmTVhIT2gxczR1MUdnYnhoNVU4Wjc5QXZWdFFTUkw1eFdRMWc1bg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWNiSnZsWnE2VmJyVThBM0NrekdJblZjNURRUjRJdFU5dXo4RDdoUjhCQlJ0QWNGblJHUjBBZlRnRW9ESEtRQVBmSWw5VlVjTFhSNm1DNURtM3B2NUZoWUs2aWxDb21BdWswRmtCdVdTeENvbHQ0TlpNbHRXMWZ2Wjc0RXQ4Y2Y2TGNfQw?oc=5"
         }
       ]
     },
     {
       "id": "evt-20261229-008",
       "tracks": [
-        "CPO"
-      ],
-      "targets": "亨通光电（600487）",
-      "eventTypes": [
-        "公司公告"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
-      "evidenceStrength": "中",
-      "coreFact": "亨通光电定增募资总额上限调减至60.52亿元，较此前调减5.84亿元。",
-      "marketInterpretation": "",
-      "rumorNote": "",
-      "publishTime": "2026-12-28",
-      "sources": [
-        {
-          "name": "观点网",
-          "time": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NV3c5UGg3SXVmVW0zOVp6aG5qV0c0QzFWODdmY3VOcmFiU0ZXVlpNZXA4YkVoeUMtUUpibTEwTk9TQW8yR2NtRF80MW9kczh6LTF0cnQyNGhqT2dhN21DanVB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261229-009",
-      "tracks": [
         "国产算力"
       ],
-      "targets": "摩尔线程（688795）",
+      "targets": "摩尔线程（688795.SH）",
       "eventTypes": [
-        "技术进展"
+        "技术进展",
+        "公司公告"
       ],
       "sentimentFactor": "待验证",
       "impactDirection": "正面",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "摩尔线程宣布全国产化“庐山”工程，称打通先进算力全链条国产化，十万卡集群支持10万亿参数训练。",
-      "marketInterpretation": "媒体称其为国产算力全链条国产化进展。",
+      "coreFact": "摩尔线程宣布全国产化“庐山”工程，打通先进算力全链条国产化，并称十万卡明年启动。",
+      "marketInterpretation": "媒体称其正成为京东AI服务重要算力支撑。",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
@@ -251,9 +213,34 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WN19seEpjNzdJQmpCVUF0eHdneVFaX3NwWVlfdFlkMTV5dkFzNF9mWHlyeVN5YnB3dlh1WlQ2NHZHQXVKem1fZVZMS2ZhajdHNWZQSS10aWhKZFVTdHJreVdRTUg?oc=5"
         },
         {
-          "name": "新浪网",
+          "name": "21财经",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XZnZlUkRDR2JWQ0NTbUNfT0ZudUN6NlRHelJEMnp1S2NXdmx0dnQ2alM3WExxakNBQzN0eWZGbUhCR3RzT0M2MjVKYmJDQzdNSXdOaGZVTHdxMnNYSGs3d0lmQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT2FEellqbDc4QU9SWWVvcXc3MndlWlh5b1Q3X1dQQmRzbjNGX1NJcWl0bjhiMFRUbWF2SGlERHBVWTN6aFNycUx1SThXeWVDYWJHWUxRbWt6WURCb2c0VDVMQmhtYmU2dzFvU0p5R2IwSEFPUWw2TndUSGtEX0g4bHhfRkxGcGdZTnRUNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-009",
+      "tracks": [
+        "国产算力"
+      ],
+      "targets": "每日互动（300766.SZ）",
+      "eventTypes": [
+        "供应链变动"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "每日互动携手华为昇腾交付浙江首单Atlas 850E，推进国产算力布局。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "驱动之家",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLNXNxNUZtQjh6dUVybkV5OTJEU1VfZVp4T1ZubC1LWFRGVm5aa0MzbVFvRFQwNEJFVXUwRVdtS2Juclc5T1JWQWlzNEptdzFhQ1cwUjZzWmE?oc=5"
         }
       ]
     },
@@ -267,23 +254,18 @@
         "行业数据"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "中性",
       "impactHorizon": "中期",
       "evidenceStrength": "中",
-      "coreFact": "报道称2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗。",
-      "marketInterpretation": "媒体称行业面临交付与现金流考验。",
+      "coreFact": "第一财经报道，国产算力从芯片突围走向十万卡集群，产业竞争进入系统协同期。",
+      "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-28",
+      "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "虎嗅网",
-          "time": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCSzB2bF90cWhQM0tWSmpUeXpHSmNuNEcwMzBhZF9JTnZJWUdlS3psWm5DVU5oUG0xTE41TGo5aFVDNDFtazlxSFZibjRDNVhRa3JBeQ?oc=5"
-        },
-        {
-          "name": "36Kr",
-          "time": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kR0lvZXlQVm42RzNxWWVKbmU0a3YwbTI5UTFYY3NEZ1NLUWJmYzdFenc3NVZXMEprR3dMcTFxZXFLUEM4Q2JlOV9xMWIyN2FZZEE0?oc=5"
+          "name": "第一财经",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmR2tvTGstQWVOQXlrdl9HSUliYWpwYUNsTTN0S2VNVlJfOXV5TnNfekt0MUZSV1F0VndVSkRCQzZkd2I4eDhvTENMNGJUNFd1dUlj?oc=5"
         }
       ]
     },
@@ -292,21 +274,21 @@
       "tracks": [
         "国产算力"
       ],
-      "targets": "赛意信息（300687）、华为",
+      "targets": "赛意信息（300687.SZ）",
       "eventTypes": [
         "供应链变动"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "中性",
       "impactHorizon": "中期",
-      "evidenceStrength": "弱",
-      "coreFact": "赛意信息携手华为深化合作，昇腾夯实工业AI国产算力底座。",
+      "evidenceStrength": "中",
+      "coreFact": "赛意信息与华为深化合作，以昇腾夯实工业AI国产算力底座。",
       "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "www.icloudnews.net",
+          "name": "人工智能",
           "time": "2026-12-29",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xNTlMZ0s5U3BhOHBhTWxqMFNZZ2JYWWN1YmVjT0NaMVgtbXV1UTlSN0oyQ005UWdBd0N3ekhqaDd0cXVFNHNmTGEyYjZjZHhsY0E?oc=5"
         }
@@ -315,7 +297,57 @@
     {
       "id": "evt-20261229-012",
       "tracks": [
-        "国产算力"
+        "存储芯片"
+      ],
+      "targets": "长鑫存储",
+      "eventTypes": [
+        "供应链变动"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "待观察",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "朝鲜日报中文版报道，中国长鑫存储为腾讯供应价值200亿元人民币的DRAM。",
+      "marketInterpretation": "",
+      "rumorNote": "该报道为境外媒体消息，未见双方公告确认。",
+      "publishTime": "2026-12-30",
+      "sources": [
+        {
+          "name": "朝鮮日報中文版",
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWM4STlIR01xM1JvdjB0TEJNM0M1UXlBNXNsMEFTWlgwYUpsc3JaNkVEeUNFQlVDSmpna0lqNkYwdnp2V0E3a2xSdnlkdWtUZGluSE5wSG1DYWxlVnhRNGg4ZlJlQUs3eGxxVl95ZnJIQzB1THJNU3RjV00wODhESWd5a0p0TXl0QTVPT2pSNktjelltNjJ0czVpLXotYkEx?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261230-013",
+      "tracks": [
+        "存储芯片"
+      ],
+      "targets": "行业整体",
+      "eventTypes": [
+        "政策监管"
+      ],
+      "sentimentFactor": "政策因子",
+      "impactDirection": "待观察",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "新浪财经报道，五角大楼将中国存储芯片巨头移出“涉军”名单。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-30",
+      "sources": [
+        {
+          "name": "新浪财经",
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sNC1LaFRtdFRtWk1qOEgweXNiTlpkNWFDaTcyVTNab0kzQ1pJdDAwRGZhSS1ST1lPNGhMc0RvSEZuMElvWlM2Q0VCeGRiRFF2cWZ1TFNrbVVocHlKZFAzRzVzVTRpcHBtcmlNa28xSkFJLU90cGp3Yw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-014",
+      "tracks": [
+        "存储芯片"
       ],
       "targets": "行业整体",
       "eventTypes": [
@@ -323,22 +355,98 @@
       ],
       "sentimentFactor": "待验证",
       "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "弱",
-      "coreFact": "摩尔线程张建中称中美AI算力约1∶7，国产GPU供给紧张。",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "高盛资管削减存储芯片股敞口，预计DRAM供应缺口收窄。",
       "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "搜狐网",
+          "name": "Moomoo",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTWpCX2Utd1lhNTZlQXJ1U04tLUhlWUl1dnRkOVZxQWFjNVVxVDNteHRyTzFvSFQtZjE0Y0RYbGJxdlBVbkE3VHlBaC0yZEJwMWNrWWRfdVQzUXR6NEQtOUtnLUNOR0hUTW4tRzVFRDI2LTBvc2Y4RTJkQUJzQ1Zzak1RX1RkbkNj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlZUEtUDRUVkhTbDVfMmYwdzZiQkdHZHJGdW5vc2dTZnhzUGFYdENFZTVTSDlHa3RuVnA3NmRiZUYtVkh0cjcxN05KTGdyTnU2c19ieVZ3ampnWFkt?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261229-013",
+      "id": "evt-20261230-015",
+      "tracks": [
+        "存储芯片"
+      ],
+      "targets": "行业整体",
+      "eventTypes": [
+        "行业数据",
+        "机构观点"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "机构预测明年Q1 DRAM合约价涨幅收敛，NAND转跌。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-30",
+      "sources": [
+        {
+          "name": "www.hstong.com",
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iSE43MnNCdzhZejVOcDhXY040RFViTy1OUF8wQ1FJVjR2YTdRNy1ob2dWWXJkRFRsZlh3RDhPb1hYUk5JeDNIMTNVOTc5UTQyR0NfS1NPU3BLNF9Md1pxV053?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-016",
+      "tracks": [
+        "存储芯片"
+      ],
+      "targets": "美光科技（MU.O）",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "美股AI芯片与存储板块集体收跌，美光科技跌4.54%。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-30",
+      "sources": [
+        {
+          "name": "21财经",
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVE5wbjlEdk5CNHAzaldhZ1R5MjVtOFh0TDR6dFlSS09ueEc3dWtmYVViQm9Pd3BJM0FJbXNSR2VFZGYzRVk4MG1TZHN3YjdnNGdvbnMxWk9oVWFVTlFRcXFXQmNVVjZWSUhIS3prRXFodzFUZEpnWVQ5bnBnRWtLY2JqQ1Z3UGZFdUUydQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-017",
+      "tracks": [
+        "恒生科技"
+      ],
+      "targets": "恒生科技指数",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "12月29日港股收盘，恒指涨0.5%，恒生科技指数涨0.48%。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "东方财富",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56OGl5S1E4b0w1dW5heE5COFpPcF8wUnRfSjdXcGFYaTJEa2h6WHNNR0FSUmFXTU9wV3lNcHhKTHVya3Q2Q01KV3dVdk96QkI2d2xscV9MSlpoWVJBOGFKMnU1dTRjdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261230-018",
       "tracks": [
         "恒生科技"
       ],
@@ -350,106 +458,170 @@
       "impactDirection": "待观察",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "12月29日港股收盘恒生指数涨0.50%，恒生科技指数涨0.48%，盘中一度涨幅扩大至2%。",
-      "marketInterpretation": "媒体称半导体、硬件设备板块领涨。",
-      "rumorNote": "",
-      "publishTime": "2026-12-29",
-      "sources": [
-        {
-          "name": "东方财富",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56OGl5S1E4b0w1dW5heE5COFpPcF8wUnRfSjdXcGFYaTJEa2h6WHNNR0FSUmFXTU9wV3lNcHhKTHVya3Q2Q01KV3dVdk96QkI2d2xscV9MSlpoWVJBOGFKMnU1dTRjdw?oc=5"
-        },
-        {
-          "name": "大河财立方",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaZ2tiREs1OTY2cE9Nb3o1aGwtaTY2aXdZMVNRQ3JOam5CcEM3Qk4yUjFlZUFNRzhGeXc0WVhhSFhsTUx3N2xrWm9HNVpHQS1yVEtZ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261229-014",
-      "tracks": [
-        "恒生科技"
-      ],
-      "targets": "智谱、联想集团（00992）、中际旭创（300308）、华虹宏力（01347）",
-      "eventTypes": [
-        "行业数据"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "短期",
-      "evidenceStrength": "中",
-      "coreFact": "港股午评显示半导体、硬件设备大涨，智谱、联想集团涨超8%，中际旭创、华虹宏力等大涨。",
+      "coreFact": "港股收评显示，恒生指数跌1.38%，恒生科技指数跌3.48%。",
       "marketInterpretation": "",
       "rumorNote": "",
-      "publishTime": "2026-12-29",
-      "sources": [
-        {
-          "name": "21财经",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVJMeWpPRzRGcV9vaEt6bWhpdkxxYVhQSlhGaWJQWE9ydmdLWDJ5WV9zSlVzck1qX3FQVXgxVzh1UHkxU2pMdWZnOUtKaWJtdW9HT2RxSHJTUmMyNW5YWkJvOVFNY0dPUks0bTZhU0NEcmpmQ3dWOXNvR0JlU01YaGtudF9ITHJWVmFQOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261229-015",
-      "tracks": [
-        "恒生科技",
-        "美股市场"
-      ],
-      "targets": "行业整体",
-      "eventTypes": [
-        "机构观点"
-      ],
-      "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
-      "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "高盛王亚军称港股AI行情尚未到终点，明年投资者会精选潜在赢家。",
-      "marketInterpretation": "",
-      "rumorNote": "",
-      "publishTime": "2026-12-29",
+      "publishTime": "2026-12-30",
       "sources": [
         {
           "name": "新浪网",
-          "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmMtWk9WOTZ0VmhndnVOUzRTdzBqU1doYTZMQXpENnRTMld1TGRqYkJxUmEzYkk0VXpBSHdjM1dCQzdMbkpxQ3RGamJ3Umh1Q2dRVDhNWXZadkJoOUFUNTJsTXk0czlaMkJsTDRQd1p6SzZqWHFseTEyY04xMzl6eXV3?oc=5"
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbFFDdzFDcUZoMFFwTjJvMGx4VVpNdThleVVHaWVOZkhvQUd4UlZBb0k3NF9zdFFQeDBJVFBtcHNHNEdObVloN0hIbklyR083Y2UxTkt5X25TSWYteDBNZURnN0RmZjBqcDN5eGVUQmIxTFE0ZWlRYUoxUWNXSERxa3pXaw?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261229-016",
+      "id": "evt-20261229-019",
       "tracks": [
-        "美股市场"
+        "恒生科技"
       ],
-      "targets": "行业整体",
+      "targets": "晶泰控股（2228.HK）",
       "eventTypes": [
         "行业数据"
       ],
-      "sentimentFactor": "风险因子",
-      "impactDirection": "负面",
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
       "impactHorizon": "短期",
       "evidenceStrength": "中",
-      "coreFact": "美股三大指数集体收跌，芯片股承压，稀土概念股逆势大涨，金龙指数跌近3%。",
-      "marketInterpretation": "媒体称美国袭击古巴及AI芯片出口限制施压市场。",
+      "coreFact": "港股“硬科技”板块情绪回暖，晶泰控股涨近10%。",
+      "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "21财经",
+          "name": "同花顺财经",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDBnb1g1eHpWYndQR2Z6TU9YZzVTX0JsOXRnNWFmYmpMclpQczIyd3ZRRngyV2lhM0NFZEMtVmN2VG5DWXRsWkE5X2FQcFBvUHcxREdwaGlralAzWDZpd0NSSEdKd2p4bTFGVE8xTVd3QkM0Slc2anVTX1BQdUlhajRnR0htb2VqY2ZCbQ?oc=5"
-        },
-        {
-          "name": "东方财富",
-          "time": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RUWduZldOdkFEVDNteVRHRG95Nm1XZ3gzV04tYWozVlZBdF9scWFuRG91TXBPemJlakJzcG9iMHhkekctQ19xNkVqYXhTMElKX1Vvd1hTQVphZlBad0lVZGtiMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YY0FqS3JudnpGRkN5NmMtQXpqZzU3aUMxcENIVi1aSGFWQ0tQaHhBeGhUNWZ1ZnBaUHEzWUJNY3lHR2ktQ2MyUGFKY3dEc0VTLWFadE5Ma3BtMTFGSXBsb1ZR?oc=5"
         }
       ]
     },
     {
-      "id": "evt-20261229-017",
+      "id": "evt-20261229-020",
+      "tracks": [
+        "恒生科技"
+      ],
+      "targets": "行业整体",
+      "eventTypes": [
+        "机构观点"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "中性",
+      "impactHorizon": "中期",
+      "evidenceStrength": "中",
+      "coreFact": "财联社报道，券商对港股2027年走势存在分歧与共识。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "财联社电报",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zRldxMlJrZDQwdW5TTlBzRGtJVjE2Q1VFUXRnUkhONHBOb3E4dDd5ZDlValBUUm9kZXhaeWVUUXhiVHpzZEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-021",
+      "tracks": [
+        "美股市场"
+      ],
+      "targets": "美股三大指数",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "流动性因子",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "美股三大指数连续第二日收跌，AI交易再遭冲击，美债收益率升破5%。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "新浪新闻",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVQ25pVGhnV0o0OGplc2pWSjNIWW9fazdBZEY5b0NfM1dNeWR5Mllmc2xycDd2NjhKYThQMDgxc3Z5VV9xV2IyMzViSUFLYWVrZkFhWkkwRjdzaVQ2VC1ZcnJLUHlYUVpLZWIwUEVYZHk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-022",
+      "tracks": [
+        "美股市场"
+      ],
+      "targets": "美股三大指数",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "美股收跌，存储、贵金属、加密矿企跌幅居前，稀土板块延续涨势。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "东方财富",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zS29KQVJmYnduWWJERzNpRTJWdkpyVUJHWDIwdUlGUUszcXB4d2NXek1HRzhMVUotY20wMzd4ZWozRkpiZHRpWGhOZEJkVUFVTFJuVHFsZWpMVGFUUV9jRw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-023",
+      "tracks": [
+        "美股市场"
+      ],
+      "targets": "美股三大指数",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "流动性因子",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "华尔街日报报道，美股在收益率上升、交投清淡之际下跌。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-29",
+      "sources": [
+        {
+          "name": "华尔街日报中文网",
+          "time": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOGtfRGxzeEEwOEt4aGpsVGVtV19NaHViSnItMW9qVGs1eUh0Q1ZtTWhkRzkxSDJic29OZzhWVWwtZzh6MG1LRk0xbS1Ua3ZSbDBUamFUM0xyb0lSVk9hSjE2cFFIS3U2TG5sTm1qQVlSc2o1M0hXWlhTR3pyX1VULXR3ZU1URTRWOUd5bFpweXQ4TUMyQmdYYWZ6NmRTbktyeVNHcjF0a3pjdDl2WkNaYVlGeC1XQ0FpenhoQWREOFFTTzhKQ1J5bV82U3EwRm15Wk84cGY3eU1jOTc0eEtqNEY4QzlJeGFTRWZvbnZEU214Vjh0SmVqTGZJbU5TcmhoY0J1VkxmYm82bGdhWGNR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261230-024",
+      "tracks": [
+        "美股市场"
+      ],
+      "targets": "美股三大指数",
+      "eventTypes": [
+        "行业数据"
+      ],
+      "sentimentFactor": "待验证",
+      "impactDirection": "待观察",
+      "impactHorizon": "短期",
+      "evidenceStrength": "中",
+      "coreFact": "美股期货周二晚间小幅震荡，投资者静待美联储会议纪要。",
+      "marketInterpretation": "",
+      "rumorNote": "",
+      "publishTime": "2026-12-30",
+      "sources": [
+        {
+          "name": "英为财情 Investing.com",
+          "time": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04V3V4S2VYbFY3TTJtTHppWXdyMmJ1TlhJeWZ5U0xHR2ItOU52cmthRWVDb1M5X3E5dGR1YVpsWGg4akhzLVZidmFZQkNqeTMybXh3VVBjSXIwcG9iZlVWUkVxSUdxV055MFZtR0VCSHI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261229-025",
       "tracks": [
         "美股市场"
       ],
@@ -458,31 +630,21 @@
         "机构观点"
       ],
       "sentimentFactor": "待验证",
-      "impactDirection": "待观察",
+      "impactDirection": "中性",
       "impactHorizon": "中期",
-      "evidenceStrength": "中",
-      "coreFact": "大摩称美股明年面临美联储加息与AI投资双重考验。",
+      "evidenceStrength": "弱",
+      "coreFact": "知名投资人比尔·阿克曼再次表示“美股很便宜”。",
       "marketInterpretation": "",
       "rumorNote": "",
       "publishTime": "2026-12-29",
       "sources": [
         {
-          "name": "观点网",
+          "name": "证券之星",
           "time": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFbHJQVlVlNHU4M2RqOU5uaFVuOHlnU0pDR0hTTFNwZ2JOaVNPWm5zbVlaTWtkWHNZaHdPalFjMG1ZNFE3TnRnWGNFTmt0T1pNNUlvQVpUSVZ0eXVOQWtjNGJR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZERvOXc0QzZ3ZUhLVXh2V3YxQV85emphM2FjVzh5N09LSFZMbkdQMThYTHk4a0VJSW4xeWVhSUtPZ1J3dnk1SmxtN0ZrMW1hbFlHc1RJRkJHN01sU09YQQ?oc=5"
         }
       ]
     }
   ],
-  "rumors": [
-    {
-      "id": "rum-20261229-001",
-      "track": "存储芯片",
-      "content": "社媒讨论称长鑫存储被移出名单与苹果采购需求相关，但无权威信源佐证该因果关联。",
-      "heat": "中",
-      "platform": "新浪网",
-      "time": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wckl2LWFHQ1I5cGh1RjBPV3hIZ0pFVk1wcGZmZHRoVHIyWWI0U3p4SDd3Rkt6YlV1RVVBTEFJNldsSGlIbF9OUXM2dmlrc1p6ZGo3RDg2OXNtU0lXeURObmlQaw?oc=5"
-    }
-  ]
+  "rumors": []
 }
